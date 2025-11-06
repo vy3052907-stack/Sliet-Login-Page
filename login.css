@@ -1,0 +1,107 @@
+
+#design{
+    margin-top: 2cm;
+    width: 320px;
+    height: 441px;
+    border: 1px solid #d7dbdd;
+    border-top: none;
+    
+    
+   
+}
+#head{
+    height: 80px;
+    background-color: #055BB5;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px 5px 0px 0px;
+    
+}
+#logo{
+    height: 48px;
+    background-image: url(uploadedwebclientlogo.jpg);
+    background-size: cover;
+    width: 48px;
+   
+    
+}
+P{
+    position: relative;
+    top: 0.6cm;
+    text-align: center;
+    height: 20.8px;
+    width: 260.8px;
+    color: #055BB5;
+    font-size: 16px;
+    font-family:sans-serif;
+    margin-left: 24.72px;
+    font-weight: bold;
+}
+#username{
+    width: 257.5px;
+    height: 33.23px;
+    border-radius: .5rem;
+    border: 1px solid black;
+    opacity: 70%;
+    position: relative;
+    top: 30px;
+    margin-left: 8px;
+    border: 1px solid #d7dbdd;
+
+}
+#Password{
+    width: 257.5px;
+    height: 33.23px;
+    border-radius: .5rem;
+    border: 1px solid black;
+    opacity: 70%;
+    position: relative;
+    top: 30px;
+    margin-left: 8px;
+    margin-top: 20px;
+    border: 1px solid #d7dbdd;
+}
+#signin{
+    width: 263.5px;
+    height: 37.23px;
+    border-radius: 5px;
+    border: 1px solid black;
+    
+    position: relative;
+    top: 30px;
+    margin-left: 8px;
+    margin-top: 30px;
+    background-color:#44AC33 ;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 12.8px;
+}
+#Portal{
+    text-decoration: none;
+    position: relative;
+    top:2.2cm;
+     font-size: 14px;
+     font-weight: bold;
+     font-family: sans-serif;
+     opacity: 60%;
+     margin-left: 0.6cm;
+}
+#tophead{
+    width: 450px;
+    height: 38.8px;
+    text-wrap: initial;
+    margin-top: 0.8cm;
+    color: #5C5C5C;
+    font-size: 18px;
+    font-weight: bold;
+}
+#down{
+    height: 38.8px;
+    text-wrap: initial;
+    margin-top: 0.6cm;
+    color: #5C5C5C;
+    font-size: 18px;
+    font-weight: bold;
+}
